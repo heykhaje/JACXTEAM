@@ -1,0 +1,120 @@
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../assets/fonts/dm-sans-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../assets/fonts/space-grotesk-latin.woff2") format("woff2");
+}
+
+:root {
+  /* Dark Red Editorial Tech palette. Every colour resolves here. */
+  --color-paper: #080808;
+  --color-paper-2: #111111;
+  --color-paper-3: #181818;
+  --color-ink: #FFFFFF;
+  --color-ink-2: #A1A1A1;
+  --color-muted: #A1A1A1;
+  --color-rule: #292929;
+  --color-accent: #E50914;
+  --color-accent-2: #B20710;
+  --color-accent-ink: #FFFFFF;
+  --color-focus: #FFFFFF;
+
+  /* Type */
+  --font-display: "Space Grotesk", "Trebuchet MS", sans-serif;
+  --font-body: "DM Sans", "Segoe UI", sans-serif;
+  --font-outlier: var(--font-display);
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-title: clamp(1.625rem, 1.1vw + 1.1rem, 2.25rem);
+  --text-section: clamp(2.5rem, 3.4vw + 1.15rem, 4.25rem);
+  --text-section-lg: clamp(2.75rem, 4vw + 1.15rem, 4.75rem);
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+  --text-display: clamp(3.5rem, 11.2vw, 10.25rem);
+  --text-cta: clamp(4rem, 10.1vw, 9.4rem);
+
+  /* Space: 4px rhythm with 2px hairlines */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  /* Section rhythm, pairs vary per band */
+  --section-pad-sm: 88px;
+  --section-pad-md: 104px;
+  --section-pad-lg: 120px;
+
+  /* Layout */
+  --container: 1440px;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --nav-h: 72px;
+
+  /* Form and depth */
+  --radius-card: 2px;
+  --radius-control: 2px;
+  --radius-pill: 2px;
+  --rule-hair: 1px;
+  --shadow-card: none;
+  --tracking-display: -0.035em;
+  --tracking-title: -0.028em;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* Layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 24px;
+    --gap-columns: 24px;
+    --nav-h: 64px;
+    --section-pad-sm: 64px;
+    --section-pad-md: 72px;
+    --section-pad-lg: 88px;
+    --text-cta: clamp(2.75rem, 13vw, 6rem);
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 16px;
+    --gap-columns: 16px;
+    --section-pad-sm: 56px;
+    --section-pad-md: 64px;
+    --section-pad-lg: 72px;
+  }
+}
