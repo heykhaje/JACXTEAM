@@ -1,0 +1,32 @@
+[
+ {
+  "shape": "Redline Dossier",
+  "theme": "custom",
+  "genre": "editorial",
+  "job": "try",
+  "axes": "dark/grotesk-sans/chromatic-red",
+  "hero": "asymmetric 12-column cover: oversized two-line title BUILT TO PERFORM. crossing a tall red JX monogram plate, lede and actions anchored low left; under 60rem the title stacks and its second line crosses the top of the plate",
+  "nav": "sticky masthead: cropped mark and wordmark left, centre links, red Download App action right, 2px scroll progress rule, hamburger panel under 60rem",
+  "footer": "compact masthead: brand and one-line description, Site and Social columns, copyright and Back to top",
+  "imagery": "owner-supplied JAX Team mark in the hero plate and one Showcase frame; real app captures pending and never faked; Download carries the crossing on type over a solid red field with no image",
+  "photos": [],
+  "entry": "the oversized two-line title crossing the red JX plate, reprised at Download where READY TO EXPERIENCE crosses a red field and JAX? sits inside it",
+  "fingerprint": "Overlapping|Asymmetric spans|Hairline|Solid|Margin-aligned|Fade-up stagger",
+  "sections": [
+   "hero",
+   "showcase",
+   "features",
+   "about",
+   "download",
+   "faq",
+   "footer"
+  ],
+  "signature": "the white JX monogram on red that the headline crosses, reprised at Download where the title crosses a red field",
+  "waived": [
+   "7b"
+  ],
+  "prompt": "Landing page resmi aplikasi JAX Team bergaya premium dark red editorial tech: headline BUILT TO PERFORM., navbar dengan tombol Download App, Showcase, Features, About, FAQ, footer, CTA READY TO EXPERIENCE JAX?; fakta produk belum tersedia sehingga tidak boleh mengarang fitur, screenshot, metrik, testimoni, atau tautan.",
+  "date": "2026-12-26",
+  "mode": "build"
+ }
+]

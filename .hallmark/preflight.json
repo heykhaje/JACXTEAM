@@ -1,0 +1,17 @@
+{
+  "scanned": "2026-12-26",
+  "findings": {
+    "fonts": "Pinned by owner: Space Grotesk for display, DM Sans for body. Self-hosted latin woff2 files in assets/fonts (Google Fonts, OFL).",
+    "palette": "Pinned by owner as Dark Red Editorial Tech: #080808, #111111, #181818, #E50914, #B20710, #FFFFFF, #A1A1A1, #292929. Defined once in styles/tokens.css.",
+    "motion": "No framework. CSS transitions on colour and transform, one IntersectionObserver reveal, requestAnimationFrame scroll progress. Reduced-motion fallbacks in styles/base.css and component rules.",
+    "spacing": "4px rhythm declared in styles/tokens.css (2px hairlines allowed). Section paddings vary by band.",
+    "framework": "Static HTML, CSS and vanilla JS. Empty workspace at pre-flight; no package.json or design.md."
+  },
+  "material": {
+    "real": ["JAX Team brand name", "owner-supplied logo image (red field, white JX monogram)", "required hero headline BUILT TO PERFORM.", "required download headline READY TO EXPERIENCE JAX?", "nav labels Home, About, Features, Showcase, FAQ, Download App", "job: download the application"],
+    "pictures": ["official JAX Team mark in hero plate, three showcase placeholder plates and download plate", "real app captures are pending and slots are wired for replacement"],
+    "absent": ["app screenshots", "feature list", "app function detail", "supported platforms", "download URL", "social profile URLs", "update policy", "metrics", "testimonials", "team names or locations"]
+  },
+  "preserve": ["Space Grotesk and DM Sans at owner request", "pinned palette hex values", "owner-supplied logo image", "required headlines and nav labels"],
+  "introduce": ["Redline Dossier custom structure", "Hallmark tokens.css and base.css scaffold", "hero-first build and review", "placeholder slots for product captures and features", "single-file URL configuration in scripts/config.js"]
+}
